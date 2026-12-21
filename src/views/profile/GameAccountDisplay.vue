@@ -32,7 +32,7 @@ const today = new Date().toISOString().slice(0, 10)
     <!--图片展示区域-->
     <div class="main-block">
       <!--页码-->
-      <div class="page-no">
+      <div class="page-no blue-text-color">
         <p>{{ accountIndex + 1 }} / {{ accountListLength }}</p>
       </div>
       <!--图片-->
