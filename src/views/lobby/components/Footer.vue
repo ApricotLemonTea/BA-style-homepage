@@ -169,7 +169,7 @@ const copyMailAddress = async () => {
       <a-popover>
         <div
           class="project css-cursor-hover-enabled"
-          @click="openUrl('https://github.com/ApricotLemonTea/BA-style-homepage')"
+          @click="openUrl('https://github.com/ApricotLemonTea')"
         >
           <img src="/img/github.png" alt="" />
           <span>GitHub</span>
